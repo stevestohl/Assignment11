@@ -42,7 +42,37 @@
 
 //STEP 4
 
+    // function generateId(length) {
+    //     const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+    //     let result = "";
+
+    //     for (let i = 0; i < length; i++) {
+    //         let randomIndex = Math.floor(Math.random() * chars.length);
+    //         result += chars[randomIndex];
+    //     }
+
+    //     return result;
+    // }
+
+    // console.log(generateId(8)); 
 
 
 
 //STEP 5
+
+    // function Longest_Country_Name(countries) {
+    //     let longest = "";
+
+    //     for (let country of countries) {
+    //         if (country.length > longest.length) {
+    //             longest = country;
+    //         }
+    //     }
+
+    //     return longest;
+    // }
+
+    // console.log(Longest_Country_Name(["Australia", "Germany", "United States of America"]));
+
+
+
